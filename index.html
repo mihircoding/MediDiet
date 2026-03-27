@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MediDiet Redirect</title>
+  <script>
+    (function () {
+      var target = '/medidiet_app.html';
+      var q = window.location.search || '';
+      var h = window.location.hash || '';
+      window.location.replace(target + q + h);
+    })();
+  </script>
+</head>
+<body></body>
+</html>
