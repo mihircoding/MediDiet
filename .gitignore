@@ -5,3 +5,9 @@ node_modules
 .DS_Store
 Thumbs.db
 *.log
+
+# Built web bundle for Capacitor (run npm run build:www; may copy supabase-config)
+www/
+
+# Optional local live-reload override (do not commit machine IPs)
+capacitor.config.local.json
