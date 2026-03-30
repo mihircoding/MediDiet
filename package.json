@@ -4,10 +4,23 @@
   "version": "0.1.0",
   "scripts": {
     "build:config": "node scripts/generate-supabase-config.js",
-    "dev": "npm run build:config && http-server . -p 3010 -a 127.0.0.1 -c-1",
+    "build:www": "node scripts/prepare-www.js",
+    "cap:sync": "npm run build:www && npx cap sync",
+    "cap:open:android": "npx cap open android",
+    "cap:open:ios": "npx cap open ios",
+    "app:prepare": "npm run build:config && npm run build:www && npx cap sync",
+    "dev": "npm run build:config && node scripts/run-dev-server.js",
     "start": "npm run dev"
   },
+  "dependencies": {
+    "@capacitor/android": "^7.2.0",
+    "@capacitor/app": "^7.0.1",
+    "@capacitor/core": "^7.2.0",
+    "@capacitor/ios": "^7.2.0",
+    "@capacitor/status-bar": "^7.0.1"
+  },
   "devDependencies": {
+    "@capacitor/cli": "^7.2.0",
     "dotenv": "^16.6.1",
     "http-server": "^14.1.1",
     "serve": "^14.2.4"

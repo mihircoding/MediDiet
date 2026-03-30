@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">MediDiet</string>
+    <string name="title_activity_main">MediDiet</string>
+    <string name="package_name">com.medidiet.app</string>
+    <string name="custom_url_scheme">com.medidiet.app</string>
+</resources>
