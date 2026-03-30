@@ -3,3 +3,5 @@
 
 window.MEDDIET_SUPABASE_URL = 'https://YOUR_PROJECT_REF.supabase.co';
 window.MEDDIET_SUPABASE_ANON_KEY = 'YOUR_ANON_PUBLIC_KEY';
+// Optional: merges USDA generic foods into Food log (https://fdc.nal.usda.gov/api-key-signup.html)
+window.MEDDIET_FDC_API_KEY = '';
